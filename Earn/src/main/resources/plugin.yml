@@ -1,0 +1,10 @@
+name: Earn
+version: '1.0-beta'
+main: org.bnjrKemal.earn.Earn
+api-version: '1.21'
+depend:
+  - BPrisonV2
+  - MineBlocks
+  - Multiplier
+  - Pickaxe
+  - MineV2

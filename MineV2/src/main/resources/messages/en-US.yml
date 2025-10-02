@@ -1,0 +1,16 @@
+prefix: "§6[bPrison] §r"
+
+messages:
+  mine-created: "%prefix% §aYour mine has been successfully created!"
+  mine-deleted: "%prefix% §cYour mine has been deleted."
+  no-mine: "%prefix% §cThere is no mine yet."
+  invalid-location: "%prefix% §cInvalid location!"
+  teleported: "%prefix% §aTeleported to your mine."
+  already-have-mine: "%prefix% §cYou already have a mine."
+  database-error: "%prefix% §cA database error occurred!"
+  config-reloaded: "%prefix% §aConfiguration file reloaded."
+  unknown-command: "%prefix% §cUnknown command. Type /mine help for assistance."
+  no-found-powered-rail: "§cThe schematic does not contain enough POWERED_RAIL blocks!"
+  no-unclaimed-mine-locations: "§cNo unclaimed mine locations available!"
+  mine-expanded: "%prefix% §aYour mine has been expanded to level §e%amount%§a!"
+  mine-expand-limit: "%prefix% §cYou cannot expand more than §e%limit%§c times."

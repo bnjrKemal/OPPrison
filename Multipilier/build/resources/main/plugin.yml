@@ -1,0 +1,6 @@
+name: Multiplier
+version: '1.0-beta'
+main: org.bnjrKemal.multiplier.Multiplier
+api-version: '1.21'
+depend:
+  - BPrisonV2

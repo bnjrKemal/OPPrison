@@ -1,0 +1,13 @@
+multipliers:
+  default:
+    money: 1
+    token: 1
+    blockcurrency: 1
+  vip:
+    money: 2
+    token: 2
+    blockcurrency: 2
+  mvip:
+    money: 3
+    token: 4
+    blockcurrency: 5

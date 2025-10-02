@@ -1,0 +1,12 @@
+prefix: "§6[bPrison] §r"
+
+messages:
+  mine-created: "%prefix% §aMadeniniz başarıyla oluşturuldu!"
+  mine-deleted: "%prefix% §cMadeniniz silindi."
+  no-mine: "%prefix% §cHenüz bir madeniniz yok."
+  invalid-location: "%prefix% §cGeçersiz konum!"
+  teleported: "%prefix% §aMadeninize ışınlandınız."
+  already-have-mine: "%prefix% §cZaten bir madeniniz var."
+  database-error: "%prefix% §cVeritabanı hatası oluştu!"
+  config-reloaded: "%prefix% §aYapılandırma dosyası yeniden yüklendi."
+  unknown-command: "%prefix% §cBilinmeyen komut. Yardım için /mine yardım yazın."

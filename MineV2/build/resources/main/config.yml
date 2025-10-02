@@ -1,0 +1,27 @@
+lang: en-US
+
+# If true, the mine will automatically reset over time.
+autoReset: true
+
+# Cooldown (in seconds) between each /mine reset command per player.
+# Players with the permission: bprison.mine.reset.<seconds>
+# will have their cooldown overridden.
+#
+# Example:
+#   mine.reset.60     → 60 seconds cooldown
+#   mine.reset.0      → no cooldown
+#   If player has no permission, this default value is used.
+resetCooldownSeconds: 300
+
+
+max-expand: 12
+
+# Automatically give a mine to the player when they join the server.
+giveMineOnJoin: false
+
+# Block distribution inside the mine.
+# Each material is given with its spawn chance (total must be <= 1.0).
+blocks:
+    COBBLESTONE: 0.6
+    MOSSY_COBBLESTONE: 0.3
+    STONE: 0.1

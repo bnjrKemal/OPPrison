@@ -1,0 +1,8 @@
+name: MineV2
+version: '1.0-beta'
+main: org.bnjrKemal.mineV2.MineV2
+api-version: '1.21'
+depend:
+  - ChunkV2
+commands:
+  mine:
