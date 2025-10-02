@@ -1,0 +1,8 @@
+name: BPrisonV2
+version: 1.0
+main: org.bnjrKemal.bPrisonV2.BPrisonV2
+api-version: 1.21
+commands:
+  bprison:
+    description: Main command for BPrisonV2
+    usage: /<command>

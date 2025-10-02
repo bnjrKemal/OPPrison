@@ -1,0 +1,78 @@
+mines:
+  rebirth:
+    10-49:
+      COAL_ORE: 0.4
+      STONE: 0.3
+      COBBLESTONE: 0.15
+      IRON_ORE: 0.1
+      DIAMOND_ORE: 0.05
+
+    50-99:
+      COAL_ORE: 0.35
+      STONE: 0.25
+      COBBLESTONE: 0.15
+      IRON_ORE: 0.15
+      GOLD_ORE: 0.1
+
+    100-149:
+      COAL_ORE: 0.3
+      STONE: 0.2
+      COBBLESTONE: 0.15
+      IRON_ORE: 0.15
+      GOLD_ORE: 0.1
+      REDSTONE_ORE: 0.1
+
+    150-199:
+      COAL_ORE: 0.25
+      STONE: 0.15
+      COBBLESTONE: 0.15
+      IRON_ORE: 0.15
+      GOLD_ORE: 0.15
+      REDSTONE_ORE: 0.1
+      LAPIS_ORE: 0.05
+
+    200-249:
+      COAL_ORE: 0.2
+      STONE: 0.1
+      COBBLESTONE: 0.1
+      IRON_ORE: 0.15
+      GOLD_ORE: 0.15
+      REDSTONE_ORE: 0.15
+      LAPIS_ORE: 0.1
+      DIAMOND_ORE: 0.05
+
+    500-1000:
+      COAL_ORE: 0.15
+      STONE: 0.1
+      COBBLESTONE: 0.1
+      IRON_ORE: 0.15
+      GOLD_ORE: 0.15
+      REDSTONE_ORE: 0.15
+      LAPIS_ORE: 0.1
+      DIAMOND_ORE: 0.1
+
+values:
+  COAL_ORE:
+    money: 5
+    token: 1
+  STONE:
+    money: 1
+    token: 0.2
+  COBBLESTONE:
+    money: 1
+    token: 0.2
+  IRON_ORE:
+    money: 15
+    token: 3
+  GOLD_ORE:
+    money: 25
+    token: 4
+  REDSTONE_ORE:
+    money: 20
+    token: 5
+  LAPIS_ORE:
+    money: 30
+    token: 6
+  DIAMOND_ORE:
+    money: 50
+    token: 10

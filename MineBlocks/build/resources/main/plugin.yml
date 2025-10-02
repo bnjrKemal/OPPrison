@@ -1,0 +1,7 @@
+name: MineBlocks
+version: '1.0-beta'
+main: org.bnjrKemal.mineBlocks.MineBlocks
+api-version: '1.21'
+depend:
+  - MineV2
+  - FastAsyncWorldEdit

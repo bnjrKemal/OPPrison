@@ -1,0 +1,8 @@
+name: Enchantments
+version: '1.0-beta'
+main: org.bnjrKemal.enchantments.Enchantments
+api-version: '1.21'
+depend:
+  - MineV2
+commands:
+  enchantments:

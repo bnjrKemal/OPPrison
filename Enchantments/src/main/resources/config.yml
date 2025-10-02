@@ -1,0 +1,64 @@
+jackhammer:
+  gui:
+    material: GOLDEN_SHOVEL
+    name: "&eJackhammer"
+    lore:
+      - "&7Allows you to mine"
+      - "&eOne row&7 of blocks at once."
+      - "&7It breaks blocks quickly."
+      - ""
+      - "&7Current level: &e%level%"
+      - "&7Current chance: &e%chance%%"
+      - "&cMaximum level: &e%total-level%"
+      - "&7Cost:"
+      - "{currency-format}"
+      - ""
+      - "§fTo upgrade, §7SHIFT+RIGHT CLICK"
+      - "§fTo refund, §7SHIFT+LEFT CLICK"
+      - ""
+    glow: true
+    slot: 10
+  currency-format: "§a → %currency% » %price%"
+  total-level: 1000
+  min-chance: 0.5
+  max-chance: 75.0
+  currencies:
+    token:
+      initial: 5000
+      increase: 10000
+    money:
+      initial: 5000
+      increase: 10000
+  start-level: 5
+  cooldown: 30
+  refund:
+    enabled: true
+    percentage: 50.0
+  countBlocksBroken: true
+
+tokenfinder:
+  gui:
+    material: IRON_PICKAXE
+    name: "&bToken Finder"
+    lore:
+      - "&7Increases token drop rate"
+      - "&7based on mining activity."
+      - ""
+      - "&7Maximum level: &e%total-level%"
+      - "&7Chance: &e%chance%%"
+      - "&7Cost: &e%cost% Tokens"
+    glow: false
+    slot: 12
+  total-level: 500
+  min-chance: 0.1
+  max-chance: 99.0
+  currencies:
+    token:
+      initial: 2000
+      increase: 5000
+  start-level: 1
+  cooldown: 15
+  refund:
+    enabled: true
+    percentage: 40.0
+  countBlocksBroken: false
