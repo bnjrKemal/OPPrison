@@ -1,0 +1,40 @@
+# The distance (in blocks) between the centers of each mine.
+distanceBetween: 500
+
+# The Y-coordinate at which the schematic will be pasted.
+height: 120
+
+# The name of the schematic file to paste (must be located in the schematics folder).
+schematic: "firstmine.schem"
+
+# Game rules to apply to the mine world.
+gameRules:
+  doDaylightCycle: true
+  doWeatherCycle: true
+  doMobSpawning: true
+  doFireTick: true # In others, it will be the default mode.
+  #doTileDrops: true
+  #doEntityDrops: true
+  #doLimitedCrafting: false
+  doInsomnia: false
+  doImmediateRespawn: true
+  #doPatrolSpawning: true
+  #doTraderSpawning: true
+  #doWardenSpawning: true
+  #doMobLoot: true
+  keepInventory: true
+  mobGriefing: false
+  #naturalRegeneration: true
+  #showDeathMessages: true
+  announceAdvancements: false
+  #forgiveDeadPlayers: true
+  spawnRadius: 0
+  #disableElytraMovementCheck: false
+  #reducedDebugInfo: false
+  #universalAnger: false
+  #spectatorsGenerateChunks: true
+  #playersSleepingPercentage: 100
+  #globalSoundEvents: true
+  #commandBlockOutput: false
+  #logAdminCommands: true
+  #sendCommandFeedback: true

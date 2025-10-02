@@ -1,0 +1,10 @@
+giveOnJoin: true
+dropPickaxe: false
+
+pickaxes:
+  wooden_pickaxe:
+    item:
+    token: 1
+    money: 1
+    blockcurrency: 1
+    #CoinsEngine'nin currencyleri vs.

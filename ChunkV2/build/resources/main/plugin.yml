@@ -1,0 +1,8 @@
+name: ChunkV2
+version: '1.0-beta'
+main: org.bnjrKemal.chunkV2.ChunkV2
+api-version: '1.21'
+softdepend:
+  - FastAsyncWorldEdit
+commands:
+  chunkv2:
